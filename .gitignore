@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+FedDISC/cache/
+FedDISC/outputs_fedmura/
